@@ -1,4 +1,4 @@
-SMART STREET LIGHT SYSTEM
+SMART CORRIDOR LIGHT SYSTEM
 
 Greater Noida Institute of Technology (GNIOT), Greater Noida
 
@@ -10,7 +10,7 @@ Innovation and Design Thinking Lab Project
 
 1. Project Overview
 
-The Smart Street Light System is an automatic lighting system designed to switch street lights ON and OFF according to the surrounding light intensity.
+The Smart Corridor Light System is an automatic lighting system designed to switch corridor lights ON and OFF according to the surrounding light intensity.
 
 It uses an LDR sensor module and a relay module to control the LED automatically.
 
@@ -42,7 +42,7 @@ During Daytime
 
 - The LDR detects sufficient light.
 - The relay keeps the LED OFF.
-- The street light remains switched OFF.
+- The corridor light remains switched OFF.
 
 During Nighttime
 
@@ -59,11 +59,11 @@ During Nighttime
 
 6. Applications
 
-- Street lighting systems.
-- Parking areas.
-- Gardens and outdoor lighting.
-- Residential areas.
-- College campuses.
+- College corridors.
+- Office corridors.
+- Residential buildings.
+- Hospitals.
+- Educational institutions.
 
 7. Advantages
 
@@ -81,13 +81,13 @@ During Nighttime
 
 9. Future Scope
 
-- Can be extended to control multiple street lights.
+- Can be extended to control multiple corridor lights.
 - Can be integrated with solar power systems.
-- Can be implemented on a larger scale for smart city applications.
+- Can be implemented in large buildings and institutions.
 
 10. Conclusion
 
-The Smart Street Light System provides an automatic solution for controlling street lights based on surrounding light conditions. It switches the LED OFF during daytime and ON during nighttime using an LDR sensor and relay module.
+The Smart Corridor Light System provides an automatic solution for controlling corridor lights based on surrounding light conditions. It switches the LED OFF during daytime and ON during nighttime using an LDR sensor and relay module.
 
 This project demonstrates a simple, economical and efficient application of automation that helps reduce unnecessary electricity consumption.
 
@@ -95,13 +95,13 @@ This project demonstrates a simple, economical and efficient application of auto
 
 11. Project Details
 
-Project Name: Smart Street Light System
+Project Name: Smart Corridor Light System
 
 Institute: Greater Noida Institute of Technology (GNIOT), Greater Noida
 
 Department: Computer Science and Engineering
 
-Project: Innovation and Design Thinking Lab
+Subject: Innovation and Design Thinking Lab
 
 Group Number: 5
 
